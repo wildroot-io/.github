@@ -2,7 +2,7 @@
 
 Open infrastructure for decentralized naming, identity, communication and storage.
 
-**[Explore the project hub](https://wildroot-io.github.io)** · [Wildroot website](https://wildroot.io)
+**[Explore the project hub](https://wildroot-io.github.io)** · [Wildroot website](https://wildroot.io) · Maintained by [keptlive](https://github.com/keptlive)
 
 ## Projects
 
