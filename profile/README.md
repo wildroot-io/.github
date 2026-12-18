@@ -1,6 +1,6 @@
 # Wildroot
 
-Transparent, controllable small-model machine learning for social media and news, alongside open infrastructure for decentralized naming, identity, communication, and storage.
+Transparent, controllable small-model machine learning for social media and news, alongside an experimental desktop browser ([Wildroot Browser](https://wildroot.io/browser/) · [Linux & Windows downloads](https://wildroot.io/download/)) with decentralized identity, IPFS/Arweave/Sia storage, and one-click publishing of decentralized websites across protocols.
 
 **[Explore the project hub](https://wildroot-io.github.io)** · [Wildroot](https://wildroot.io) · [Model report card](https://wildroot.io/model/) · [Live numbers](https://wildroot.io/numbers/) · Maintained by [keptlive](https://github.com/keptlive)
 
